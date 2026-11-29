@@ -87,7 +87,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] p {
     color: #596C60;
     font-size: 15px;
 }
-
+[data-testid="stToolbar"] {
+    display: none !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
