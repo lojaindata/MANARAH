@@ -1,4 +1,5 @@
-streamlit
-pandas
-python-terrier
-nltk
+streamlit==1.67.0
+pandas==3.0.3
+python-terrier==1.0
+pyterrier==1.1.2
+nltk==3.10.4
